@@ -41,7 +41,7 @@ const pageDescription = "Born to run, loves to ride, tries to swim";
           <footer class="hero-footer">
             <nav class="social-links" aria-label="Social Media">
               <a
-                href="https://www.strava.com/"
+                href="https://www.strava.com/athletes/dmitrisidnev"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="social-link"
@@ -120,15 +120,16 @@ const pageDescription = "Born to run, loves to ride, tries to swim";
         overflow-x: hidden;
       }
 
-      .hero {
-        position: relative;
-        width: 100%;
-        min-height: 100svh;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        overflow: hidden;
-      }
+      .hero-image {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 100%;      /* высота = высота hero (= высота окна) */
+        width: auto;       /* ширина по пропорциям, может выступать за края */
+        max-width: none;
+        filter: brightness(0.78) contrast(1.06);
+    }
 
       .hero-media {
         position: absolute;
